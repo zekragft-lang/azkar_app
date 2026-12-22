@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#795548">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ذكري">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta name="description" content="ذكري - مساحة هادئة للأذكار والأدعية اليومية">
+  <title>ذكري | بالذكر تطمئن القلوب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ذكري - الرئيسية" id="homeBrand">
+      <img class="brand-logo" src="assets/logo-brown.webp" alt="ذكري" width="116" height="54">
+    </a>
+    <nav class="top-nav"><span class="nav-note">بالذكر تطمئن القلوب</span><button class="install-btn" id="installBtn" type="button"><span aria-hidden="true">⇩</span><span>تثبيت التطبيق</span></button><button class="home-nav-btn" id="homeBtn" type="button" title="العودة إلى الرئيسية" aria-label="العودة إلى الرئيسية"><span class="home-nav-icon" aria-hidden="true">⌂</span><span>الرئيسية</span></button></nav>
+  </header>
+
+  <main>
+    <section id="homeView" class="view active">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> وَاذْكُرُوا اللَّهَ كَثِيرًا</span>
+          <h1>اجعل لروحك<br><em>نصيبًا من الذكر</em></h1>
+          <p>لحظات من السكينة تبدأ بذكر الله.<br>اختر وردك، وابدأ رحلتك مع ذكري.</p>
+          <a href="#sections" class="primary-link">ابدأ الذكر <span>←</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun-disc"></div><div class="arch arch-back"></div><div class="arch arch-front"></div>
+          <div class="moon-shape"></div><div class="star star-a">✦</div><div class="star star-b">✧</div>
+          <div class="art-caption">طمأنينة · ذكر · أجر</div>
+        </div>
+      </div>
+      <div class="section-heading" id="sections"><div><span class="eyebrow">اختر وردك اليوم</span><h2>أقسام <em>ذكري</em></h2></div><span class="heading-mark">✳</span></div>
+      <div class="category-grid">
+        <button class="category-card morning-card" data-section="morning"><span class="category-icon">☀</span><span class="category-title">أذكار الصباح</span><span class="category-desc">ابدأ يومك بذكر الله</span><span class="card-arrow">←</span></button>
+        <button class="category-card evening-card" data-section="evening"><span class="category-icon">☾</span><span class="category-title">أذكار المساء</span><span class="category-desc">اختم يومك بالسكينة</span><span class="card-arrow">←</span></button>
+        <button class="category-card prayer-card" data-section="prayer"><span class="category-icon">۞</span><span class="category-title">أذكار الصلاة</span><span class="category-desc">أذكار ما بعد الصلاة</span><span class="card-arrow">←</span></button>
+        <button class="category-card ramadan-card" data-section="ramadan"><span class="category-icon">☪</span><span class="category-title">أدعية رمضان</span><span class="category-desc">أدعية من القرآن والسنة</span><span class="card-arrow">←</span></button>
+      </div>
+      <div class="quote-strip"><span>“ألا بذكر الله تطمئن القلوب”</span><small>سورة الرعد · ٢٨</small></div>
+    </section>
+
+    <section id="listView" class="view">
+      <div class="list-header">
+        <button class="back-btn" id="backBtn">→ <span>الرئيسية</span></button>
+        <div class="list-title"><span class="eyebrow" id="sectionEyebrow">وردك اليوم</span><h1 id="sectionTitle">أذكار الصباح</h1><p id="sectionSubtitle">ابدأ يومك بذكر الله</p></div>
+        <div class="progress-box"><div class="progress-top"><span>إنجاز الورد</span><b id="progressText">0%</b></div><div class="progress-track"><span id="progressBar"></span></div><small id="progressCount">0 من 0 مكتمل</small></div>
+      </div>
+      <div class="toolbar"><span id="itemsCount"></span><button id="resetBtn" class="reset-btn">↻ إعادة الورد</button></div>
+      <div id="adhkarList" class="adhkar-list"></div>
+      <div class="finish-panel hidden" id="finishPanel"><span>✦</span><h2>أحسنت، اكتمل وردك</h2><p>تقبّل الله منك، وجعل ذكرك نورًا لقلبك.</p><button id="againBtn">إعادة الورد</button></div>
+    </section>
+  </main>
+
+  <footer><img class="footer-logo" src="assets/logo-brown.webp" alt="ذكري" width="76" height="36"><small>بالذكر تطمئن القلوب</small></footer>
+  <script src="adhkar-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
